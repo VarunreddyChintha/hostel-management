@@ -1,0 +1,80 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Application Properties (contains sensitive OAuth credentials) ###
+**/application.properties
+!**/application.properties.example
+
+### Logs ###
+*.log
+backend.log
+frontend.log
+nohup.out
+
+### Node modules ###
+node_modules/
+frontend/node_modules/
+
+### Environment files ###
+.env
+.env.local
+.env.*.local
+
+### Build outputs ###
+frontend/dist/
+frontend/build/
+backend/target/
+
+### Application Properties (contains sensitive OAuth credentials) ###
+**/application.properties
+!**/application.properties.example
+
+### Logs ###
+*.log
+backend.log
+frontend.log
+nohup.out
+
+### Node modules ###
+node_modules/
+frontend/node_modules/
+
+### Environment files ###
+.env
+.env.local
+.env.*.local
+
+### Build outputs ###
+frontend/dist/
+frontend/build/
