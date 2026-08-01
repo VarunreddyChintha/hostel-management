@@ -1,3 +1,4 @@
+
 # Google OAuth2 Setup Guide
 
 This guide will help you set up Google OAuth2 authentication for the Hostel Management System.
