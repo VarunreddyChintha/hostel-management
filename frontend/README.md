@@ -1,3 +1,4 @@
+
 # Hostel Management Frontend
 
 React + TypeScript frontend for the Hostel Management System.
