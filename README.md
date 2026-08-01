@@ -1,4 +1,4 @@
-# Hostel Management System
+# Academic ERP System
 
 A full-stack hostel management application built with Spring Boot (backend) and React + TypeScript (frontend), featuring Google OAuth2 authentication for employee access.
 
