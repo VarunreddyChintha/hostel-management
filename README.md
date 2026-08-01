@@ -1,6 +1,6 @@
 # Academic ERP System
 
-A full-stack hostel management application built with Spring Boot (backend) and React + TypeScript (frontend), featuring Google OAuth2 authentication for employee access.
+A full-stack Academic ERP System for hostel management built with Spring Boot (backend) and React + TypeScript (frontend), featuring Google OAuth2 authentication for employee access.
 
 ## Features
 
